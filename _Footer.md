@@ -1,4 +1,4 @@
-@very-happy and GitHub Account of README.md has:   
+@very-happy and GitHub Account of README.md has this permission:   
 Update Application and Release in Repository  
 Create Project in Repository  
 Use HTTPS/SSH/GitHub CLI to Clone Repository  
